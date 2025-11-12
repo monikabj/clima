@@ -1,0 +1,13 @@
+# Flutter & Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+flutter_export_environment.sh
+
+# IDE
+.vscode/
+.idea/
+
+# Env (¡no commitear!)
+.env
